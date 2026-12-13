@@ -1,12 +1,12 @@
 # SELFCERK — Mailing List Privacy Notice
 
-**Last updated: 23 November 2026**
+**Updated 13 December 2026**
 
 This notice explains how SELFCERK uses your email address when you join our Coming Soon or Founding List. Joining is optional; you can unsubscribe at any time.
 
 ## Who we are
 
-SELFCERK is operated by **ORDO WORKS LIMITED**, company number **16843842**, registered in England and Wales. Registered office: 10 Paradise Close, Whittle-le-Woods, Chorley, England, PR6 7TW. We are responsible for how we use our own SELFCERK mailing-list information.
+SELFCERK is operated by **ORDO WORKS LIMITED**, company number **16843842**, registered in England and Wales. Our [company contact page](https://ordoworks.myshopify.com/policies/contact-information) lists the registered office. We are responsible for how we use our own SELFCERK mailing-list information.
 
 For privacy enquiries contact **[architectnetwork.media@gmail.com](mailto:architectnetwork.media@gmail.com)**.
 
